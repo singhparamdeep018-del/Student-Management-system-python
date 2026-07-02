@@ -21,8 +21,7 @@ WELCOME TO THE PROGRAM OF STUDENT MANGEMENT
 MENU
 1.Add Data or Create New Marksheet
 2.View Previous Records Report 
-3.Exit 
-
+3.Exit 
 ''''
 7. Select an OPtion by Entering '1' , '2' , '3' .
 
@@ -50,4 +49,4 @@ MENU
 - 'MOCO.jpg' - Logo 
 
 # Author 
-**Paramdeep Singh **
+**Paramdeep Singh**
